@@ -1,4 +1,4 @@
-# JobFlow
+# Jobreka
 
 **[Français](#français) · [English](#english)** · [Privacy policy / Politique de confidentialité](PRIVACY.md)
 
